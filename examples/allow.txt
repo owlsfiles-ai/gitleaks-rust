@@ -1,0 +1,6 @@
+# Example allowlist — one entry per line
+# fp:<sha256 fingerprint from a report>
+# path:<substring of a path to suppress>
+# rule:<rule id to suppress everywhere>
+# <bare sha256 fingerprint>
+path:examples/
